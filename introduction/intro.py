@@ -58,6 +58,22 @@ print("collage name is:" ,collage)"""
 # print( "my age is:" ,age)
 # print("my address is:" ,address)
 
+...........###################
+
+# naming convention in programming(Python)
+#1. camelCase:in camel case the first letter of first word is small and other starting word first letter is capital.
+# Example:
+# collegeName(camel)
+
+# 2.PascalCase:In pascal case both word first letter is capital.
+#Example:
+# CollegeName
+
+#Snake_case(best_case):in snake case there words separated by underscore.
+#Example:
+# college_name
+
+
 # Data type:================================]
 # 1.int
 # 2. float
@@ -83,6 +99,9 @@ print("collage name is:" ,collage)"""
 
 
 # string; the data which contains character or word inside double codes is know string
+
+#immutable:the data which cannot be changed that type of data is called immutable data type
+# string is also called a immutable bcz when once assign  then it will never be changed.
 # name="yubraj"
 # print(name)
 # print(type(name))
