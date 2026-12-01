@@ -51,3 +51,7 @@ print(s.title())
 # s = "PYTHON PROGRAMMING"
 # print(s.capitalize())
 # print(s.title())
+
+
+
+a = "enter your name"

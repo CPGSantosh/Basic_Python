@@ -54,7 +54,7 @@ hello = """case"""
 
 #swapcase: it convertsthe lower case character to highercase charcter to lowercase.
 #example:
-txt = "xaViEr"
+# txt = "xaViEr"
 # print(txt.swapcase()) output:XAvIer
 
 
@@ -64,13 +64,82 @@ txt = "xaViEr"
 #\n; IT BREAKS THE LINE.
 
 # Example
-txt = "yub\nraj"
-print(txt)
+# txt = "yub\nraj"
+# print(txt)
 
 # \t:it provides one tab swapcase
 #Example;
-num = "Lap\ttop"
-print(num)
+# num = "Lap\ttop"
+# print(num)
+
+
+
+
+# Memory interning: if the value of two varaible are identical(same) then it stores in same memory location.
+# =========Example=======
+
+# num = 5
+# n = 6
+# print(num)
+# print(n)
+
+# print(id(num))
+# print(id(n))
+
+
+# ==========Taking input from user======
+# name = input("Enter your name:")
+# print("my name is", name)
+
+# age = int(input("Enter your age:"))
+# print("my age is", age)
+
+# weight =float(input("Enter your weight;"))
+# print("my weight is",weight)
+
+# print(type(weight))
+
+
+
+# =========Searching method===========find , index, count,endswith, startwidth
+#1. find()=it is use to fi222nd index of a character if not found then return -1.
+
+# Example
+# name = "I love python programming"
+# print(name.find("python"))  output=7
+# print(name.find("e"))           output=5
+# print(name.find("q"))            output=-1
+
+#2. Index():It is also used to find index of a chatrcter but if charcter is not found then it written error.
+# Example
+# name = "i love python "
+# print(name.index("p"))  output=7
+# print(name.index("s"))     output=error
+
+# Note:1  variable ko vitra function() use garda dot lagauna parxa
+
+        # 2   Indexing always start from 0 and counting always start from 1
+
+
+#3.count: it counts how many times the search charcter repeated...
+
+# Example
+# name = "i love python programming"
+# print(name.count("m"))    output=2
+# print(name.count("s"))    output=0
+
+#4. startswith: it check wheather the first letter is correct or not
+
+# Example
+# name = "yubraj"
+# print(name.startswith("y"))  output=true
+# print(name.startswith("s"))    output=false
+
+# 5. endswith:
+name = "yubraj"
+print(name.endswith("j"))
+
+
 
 
 

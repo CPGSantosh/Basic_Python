@@ -1,4 +1,7 @@
-"""python:python is the high level, interpreted,object oriented programming language.
+#  ================Starting the python==============================
+
+"""
+python:python is the high level, interpreted,object oriented programming language.
 
 print("Hello world")why python:
 
@@ -7,7 +10,8 @@ print("Hello world")why python:
 3. we can easily used framework  to make attractive websites.
 4. it also helps in ai/ml.
 
-#print():print is a function which is used to print anything inside their quote("")"""
+#print():print is a function which is used to print anything inside their quote("")
+"""
 # print("Hello world")
 # print("santosh")
 # print("23")
@@ -45,6 +49,15 @@ collage=temporary
 print("restaurant name is:" ,restaurant)
 print("collage name is:" ,collage)"""
 
+# ==============example=======
+# restaurant = "Rajamavi clg"
+# collage = "Santra restro"
+# variable = restaurant
+# restaurant = collage
+# collage = variable
+# print(restaurant)
+# print(collage)
+
 #example 2=========
 # name="patan"
 # age="yubraj"
@@ -58,9 +71,10 @@ print("collage name is:" ,collage)"""
 # print( "my age is:" ,age)
 # print("my address is:" ,address)
 
-...........###################
+...........###################========
 
-# naming convention in programming(Python)
+# ==============naming convention in programming(Python)============
+
 #1. camelCase:in camel case the first letter of first word is small and other starting word first letter is capital.
 # Example:
 # collegeName(camel)
@@ -74,7 +88,7 @@ print("collage name is:" ,collage)"""
 # college_name
 
 
-# Data type:================================]
+#============== Data type:================================]
 # 1.int
 # 2. float
 # 3. sequential data types:
