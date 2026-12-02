@@ -95,6 +95,7 @@ print("collage name is:" ,collage)"""
 #    string
 #     list
 #     tuple
+#     Range
 
 #     4.dictionary
 #     5. null

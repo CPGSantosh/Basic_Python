@@ -73,7 +73,7 @@ hello = """case"""
 # print(num)
 
 
-
+# ==========classs 4=============
 
 # Memory interning: if the value of two varaible are identical(same) then it stores in same memory location.
 # =========Example=======
@@ -101,7 +101,10 @@ hello = """case"""
 
 
 
-# =========Searching method===========find , index, count,endswith, startwidth
+# =========Searching method===========find
+
+#  , index, count,endswith, startwidth=========
+
 #1. find()=it is use to fi222nd index of a character if not found then return -1.
 
 # Example
@@ -136,8 +139,10 @@ hello = """case"""
 # print(name.startswith("s"))    output=false
 
 # 5. endswith:
-name = "yubraj"
-print(name.endswith("j"))
+# name = "yubraj"
+# print(name.endswith("j"))
+# print(name.endswith("b"))
+
 
 
 
