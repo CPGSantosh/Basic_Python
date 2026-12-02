@@ -1,25 +1,3 @@
-# string; the data which contains character or word inside double codes is know string
-"""
-Doc string
-"""
-# Example:
-hello = """case"""
-# print(hello)      output:case
-# name="yubraj"
-# print(name)
-# print(type(name))
-
-# weight=a23.3
-# print(weight)
-# print(type(weight))
-
-# age=14
-# print(age)
-# print(type(age))
-
-
-
-#==============string function Question================
 # 1. case_conversion:
 # a.upper():it converts all the character in upper case
 
@@ -52,54 +30,10 @@ hello = """case"""
 # Exp = "example"
 # print(Exp.capitalize())  ====output==Example
 
-#swapcase: it convertsthe lower case character to highercase charcter to lowercase.
+# e..swapcase: it convertsthe lower case character to highercase charcter to lowercase.
 #example:
 # txt = "xaViEr"
 # print(txt.swapcase()) output:XAvIer
-
-
-
-#Escape charcter:
-# a.\n,\t
-#\n; IT BREAKS THE LINE.
-
-# Example
-# txt = "yub\nraj"
-# print(txt)
-
-# \t:it provides one tab swapcase
-#Example;
-# num = "Lap\ttop"
-# print(num)
-
-
-# ==========classs 4=============
-
-# Memory interning: if the value of two varaible are identical(same) then it stores in same memory location.
-# =========Example=======
-
-# num = 5
-# n = 6
-# print(num)
-# print(n)
-
-# print(id(num))
-# print(id(n))
-
-
-# ==========Taking input from user======
-# name = input("Enter your name:")
-# print("my name is", name)
-
-# age = int(input("Enter your age:"))
-# print("my age is", age)
-
-# weight =float(input("Enter your weight;"))
-# print("my weight is",weight)
-
-# print(type(weight))
-
-
 
 # =========Searching method===========find
 
@@ -146,6 +80,70 @@ hello = """case"""
 
 
 
+# ==========Slicing and Indexing============
+#variableName[start:end;jump]
+
+# 1.Indexing::indexing helps to get desired charcter from the string     hamilai jun chaihiyoteti ,matra tanni kam
+
+#Positive indexing: in positive index we can take charcter throu +
+
+# txt = "i love python programming"
+# # print(txt[7:13])     output:python
+
+# print(txt[14:25])
+# print(txt[22:25])
+
+# Jump:::jati ota skip garni ho tessma n+1 garni ho: okkk
+
+# print(txt[7:12:3])
+
+# print(txt[0:26:4])
+
+# print(txt[14:25:3])
+
+#Negative indexing:in negative indexing we take charcter from last of string using -1  
+
+# txt = "puthonndjdfg"
+# print(txt[-3:])
+# print(txt[-4:])
+
+# print(txt[-2:])   output:fg
+
+
+# for jumping
+
+# [start:end:jump]
+
+# Method 1
+
+# txt = "python"
+# print(txt[-1:-6:-2])
+# print(txt[-1:-6:-4])
+
+# method 2
+# print(txt[-2]+ txt[0])
+# print(txt[-2]+txt[-6])
 
 
 
+
+#Validating Function:
+# (isalpha,isdigit,isalnum)
+
+#1.isalpha:
+# Example
+# txt = "python"
+# txt1 = "python1"
+# print(txt.isalpha())  #output:true
+# print(txt1.isalpha())  #output:false
+
+#2 isdigit:
+#example:
+txt = "23455"
+txt1 = "344nn"
+print(txt1.isdigit())
+# print(txt.isdigit())  output=true
+
+#3 isalnum:
+txt = "3234sun"
+print(txt.isalnum())
