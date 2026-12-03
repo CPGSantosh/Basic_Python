@@ -83,9 +83,9 @@
 # ==========Slicing and Indexing============
 #variableName[start:end;jump]
 
-# 1.Indexing::indexing helps to get desired charcter from the string     hamilai jun chaihiyoteti ,matra tanni kam
+# 1.Slicing::it helps to get desired portion of charcter from the string     (hamilai jun chaihiyoteti ,matra tanni kam)
 
-#Positive indexing: in positive index we can take charcter throu +
+#Positive slicing: in positive slicing we extract certain portion of character using positive index. 
 
 # txt = "i love python programming"
 # # print(txt[7:13])     output:python
@@ -95,13 +95,14 @@
 
 # Jump:::jati ota skip garni ho tessma n+1 garni ho: okkk
 
+
 # print(txt[7:12:3])
 
 # print(txt[0:26:4])
 
 # print(txt[14:25:3])
 
-#Negative indexing:in negative indexing we take charcter from last of string using -1  
+#Negative slicing:in negative slicing we extract certain portion of character using negative index 
 
 # txt = "puthonndjdfg"
 # print(txt[-3:])
@@ -124,7 +125,15 @@
 # print(txt[-2]+ txt[0])
 # print(txt[-2]+txt[-6])
 
+# ========Indexing=========
 
+# indexing: it helps to obtain specific character from the string.
+
+# example:
+# txt = "i love python programming"
+# print(txt[12])
+
+# print(txt[-3])
 
 
 #Validating Function:
@@ -139,11 +148,47 @@
 
 #2 isdigit:
 #example:
-txt = "23455"
-txt1 = "344nn"
-print(txt1.isdigit())
+# txt = "23455"
+# txt1 = "344nn"
+# print(txt1.isdigit())
 # print(txt.isdigit())  output=true
 
 #3 isalnum:
-txt = "3234sun"
-print(txt.isalnum())
+# txt = "3234sun"
+# print(txt.isalnum()) 
+
+
+
+# =======split==it breaks the string and covert into list..
+# example
+# txt = "i love python"
+# print(txt.split())
+
+# ===strip==
+
+# example
+
+# txt = "    i love python programming "
+# print(txt.strip())    #it removes spaces from both side
+# print(txt.lstrip()) #it removes spaces from left side 
+# print(txt.rstrip()) # it remove spaces from right side.
+
+
+#===Replace:: it replace the old literal string with new literal string.
+# snytax:variableName.replace("old literal string","new literal string")
+
+# txt = "python"
+# txt1 = "i love python programming"
+# print(txt.replace("python","java"))
+
+# print(txt1.replace("programming","baby"))
+
+
+# join=== 
+#syntax: separator.join(iterable)
+
+# txt = ['i','love','python']
+# print( "@ ".join(txt))
+
+
+
